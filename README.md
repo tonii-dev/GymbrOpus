@@ -14,9 +14,11 @@ Web app per il tuo Upper A: il telefono sul pacco pesi conta le rep, misura la v
 ```
 npm install
 npm run dev      # server locale
-npm test         # test del motore delle rep su 120 serie simulate
+npm test         # test del motore delle rep su serie simulate (npx tsx scripts/sweep.ts ne prova 120)
 npm run build    # crea dist/
 ```
+
+Ogni push su `main` fa partire i test e pubblica l'app su GitHub Pages (`.github/workflows/deploy.yml`).
 Per i sensori dell'iPhone serve HTTPS: prova sul link pubblicato, non in locale.
 
 ## Struttura
